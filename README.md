@@ -13,7 +13,7 @@ Most of my work lives in private client repositories, which is why the contribut
 - **Web:** React, Next.js, Vite, Astro, Tailwind CSS
 - **Backend:** Node.js, NestJS, Hono, PostgreSQL, Prisma, Redis, BullMQ, Socket.IO, Supabase, Firebase
 - **Quality & delivery:** Jest, React Native Testing Library, Vitest, Maestro, Sentry, GitHub Actions, Docker, AWS
-- **Also:** Stripe, RevenueCat, Moyasar, Ethers.js, Viem, Wagmi, WalletConnect, Swift / SwiftUI, Kotlin / Jetpack Compose
+- **Also:** Stripe, RevenueCat, Moyasar, Ethers.js, Viem, Wagmi, WalletConnect, Swift / SwiftUI
 
 ### Apps in the stores
 
