@@ -1,7 +1,8 @@
 ## Yurii Oliferchuk
 
 **Senior React Native Developer | Full Stack (React, Node.js)**
-Salzburg, Austria · open to remote (CET)
+Salzburg, Austria · open to remote (CET)  
+[LinkedIn](https://www.linkedin.com/in/yurii-oliferchuk-487901403)
 
 I build and ship cross-platform mobile and web products end to end, from architecture and APIs to App Store and Google Play releases. I have released 10 React Native apps across healthcare, marketplaces, fintech/Web3, events and B2B.
 Most of my work lives in private client repositories, which is why the contribution graph is busier than the public repo list.
